@@ -1,0 +1,732 @@
+[
+    {
+        "frameName": "titleOla",
+        "type": "title",
+        "content": "Obrigada por continuar comigo!",
+        "style": {
+            "font-size": "2.5rem",
+            "max-width": "80vw"
+        },
+        "dataLayer": {
+            "event": "num-p2-play"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 0,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 4,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgDividaKarmica",
+        "type": "image",
+        "content": "../assets/imgs/img_analiseastrologica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 5,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 9,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "name": "imgCaminhoDividaKarica",
+        "type": "image",
+        "content": "../assets/imgs/img_potencial_astrologico.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "center",
+                "duration": 1,
+                "time": 10,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 19,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_potencial_solteira.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 20,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 32,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_vazio_solteiro.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 33,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 41,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_vazio_peito_mulher.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 42,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 51,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_vampiro_mulher.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 52,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 65,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_barreira_solteiro.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 66,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 73,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_tesouro_amor.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 74,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 80,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_solteiro_app.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 81,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 86,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_atrair_amor_solteiro.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 87,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 101,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_chave_solteiro.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 102,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 118,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 119,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 124,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila_solteira.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 125,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 142,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_povos_antigos.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 143,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 160,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_famosos.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 161,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 172,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_transito_solteiro.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 173,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 190,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila_relacionamento.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 191,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 199,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento1_solteira.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 200,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 236,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento2_solteira.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 237,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 273,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+
+    {
+        "frameName": "form3",
+        "type": "form",
+        "content": "[form3]",
+        "time": 284
+    }
+]

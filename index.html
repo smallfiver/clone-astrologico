@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Teste Astrológico - Mistérios da Alma</title>
+    <link rel="icon" href="./img/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar-top">
+        <div class="progress-bar-fill" id="progress-fill" style="width: 12.5%"></div>
+    </div>
+
+    <!-- Background -->
+    <div class="background-image-sign">
+        <img src="./img/dark-bg-wide.jpg" alt="background">
+    </div>
+
+    <div id="page-wrapper">
+        <!-- ========== STEP 1: SIGN SELECTION ========== -->
+        <div class="step ga4983248" id="step-1">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <p class="section-p">Selecione seu <span class="gradient-text">Signo Solar</span></p>
+                    <div class="sbc1945" id="sign-grid">
+                        <!-- Signs will be rendered by JS, but also hardcoded for no-JS fallback -->
+                    </div>
+                    <div class="privacy-section">
+                        <div class="privacy-text">
+                            <span class="lock-icon">🔒</span>
+                            <strong>Suas informações estão seguras</strong>
+                        </div>
+                        <p class="stats-text">+2.847 pessoas fizeram o teste hoje</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 2: DAY SELECTION ========== -->
+        <div class="step ga4983248 hide" id="step-2">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <p class="section-p">Selecione o <span class="gradient-text">dia do nascimento</span></p>
+                    <div class="dsc698" id="day-grid-container">
+                        <!-- Rendered dynamically -->
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="quizApp.goBack()">← Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 3: DECADE SELECTION ========== -->
+        <div class="step ga4983248 hide" id="step-3">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <div class="titulo-sesao">DÉCADA DE NASCIMENTO</div>
+                    <div class="decade-selector">
+                        <div class="decade-grid" id="decade-grid">
+                            <!-- Rendered by init -->
+                        </div>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="quizApp.goBack()">← Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 4: YEAR SELECTION ========== -->
+        <div class="step ga4983248 hide" id="step-4">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <div class="titulo-sesao">ANO DE NASCIMENTO</div>
+                    <div class="year-selector">
+                        <div class="year-grid" id="year-grid-container">
+                            <!-- Rendered dynamically -->
+                        </div>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="quizApp.goBack()">← Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 5: CIVIL STATUS ========== -->
+        <div class="step ga4983248 hide" id="step-5">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <div class="titulo-sesao">ESTADO CIVIL</div>
+                    <div class="birth-date-list" id="civil-status-grid">
+                        <!-- Rendered by init -->
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="quizApp.goBack()">← Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 6: DESAFIO ========== -->
+        <div class="step ga4983248 hide" id="step-6">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <div class="titulo-sesao">MAIOR DESAFIO ATUAL</div>
+                    <div class="desafio-grid" id="desafio-grid">
+                        <!-- Rendered by init -->
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="quizApp.goBack()">← Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 7: GENDER ========== -->
+        <div class="step ga4983248 hide" id="step-7">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <div class="titulo-sesao">GÊNERO</div>
+                    <div class="gender-grid">
+                        <button class="botao-sexu" onclick="quizApp.selectGender('feminino')">
+                            <img src="./img/female.png" alt="Feminino">
+                            <span>Feminino</span>
+                        </button>
+                        <button class="botao-sexu" onclick="quizApp.selectGender('masculino')">
+                            <img src="./img/masculine.png" alt="Masculino">
+                            <span>Masculino</span>
+                        </button>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="quizApp.goBack()">← Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== STEP 8: NAME ========== -->
+        <div class="step ga4983248 hide" id="step-8">
+            <div class="eh90427 container">
+                <div class="form-modal-og">
+                    <div class="titulo-sesao">SEU PRIMEIRO NOME</div>
+                    <div style="display:flex;flex-direction:column;align-items:center;gap:20px;width:100%;">
+                        <input type="text" id="name-input" class="name-input" placeholder="Digite seu nome..." autocomplete="given-name">
+                        <button class="btn-continuar" onclick="quizApp.submitName()">CONTINUAR</button>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="quizApp.goBack()">← Voltar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== LOADING ========== -->
+        <div class="step hide" id="step-loading">
+            <div class="loading-container" style="background:rgba(0,0,0,0.9);">
+                <h3>Preparando sua leitura personalizada...</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== WARNING MODAL ========== -->
+        <div class="hide" id="warning-modal">
+            <div class="modal-warning">
+                <div class="content-warning">
+                    <img src="./img/bg_divino.png" alt="Mahila" style="max-width:200px;border-radius:50%;margin-bottom:20px;">
+                    <h3>Sua leitura está pronta!</h3>
+                    <p>Ative o som para uma experiência completa. Use fones de ouvido para melhor resultado.</p>
+                </div>
+                <button class="btn-play" onclick="quizApp.startAudioExperience()">COMEÇAR</button>
+            </div>
+        </div>
+
+        <!-- ========== ANIMATION SECTION (Audio + Slideshow) ========== -->
+        <div class="hide" id="animation-section" style="position:fixed;top:0;left:0;width:100%;height:100vh;background:#0a0a0a;z-index:9998;display:flex;flex-direction:column;">
+            <div style="flex:1;position:relative;overflow:hidden;">
+                <div id="animation-display" style="width:100%;height:100%;position:relative;display:flex;align-items:center;justify-content:center;"></div>
+            </div>
+            <!-- Audio Bar -->
+            <div id="audio-astrology" style="height:150px;width:100%;background:#222222b0;position:relative;display:flex;align-items:center;">
+                <div class="audio-astrology-container">
+                    <div class="legendas" id="caption-display"></div>
+                </div>
+                <div class="buttons-audio-container">
+                    <button class="button-video" id="btn-play-pause" onclick="quizApp.togglePlay()"><img src="./img/pause.png" alt="Pause" style="width:24px;height:24px;filter:brightness(0) invert(1);"></button>
+                    <button class="button-video" id="btn-mute" onclick="quizApp.toggleMute()" style="font-size:1.5rem;color:#fff;background:none;border:none;cursor:pointer;">🔊</button>
+                </div>
+            </div>
+            <audio id="audio-player" preload="auto"></audio>
+        </div>
+
+        <!-- ========== CTA SECTION ========== -->
+        <div class="hide" id="cta-section" style="position:fixed;top:0;left:0;width:100%;height:100vh;background:#111;z-index:9998;display:flex;align-items:center;justify-content:center;">
+            <div style="text-align:center;padding:20px;">
+                <h2 style="color:#fff;font-size:2rem;margin-bottom:30px;font-family:'Sora',sans-serif;">Sua leitura está completa!</h2>
+                <p style="color:#ccc;font-size:1.2rem;margin-bottom:40px;">Descubra como ativar seu potencial astrológico</p>
+                <button class="btn-cta pulsating-button" onclick="quizApp.showVSL()" style="font-family:'Sora',serif;background:#19a10b !important;font-size:1.5rem;color:#fff;padding:15px 40px;border-radius:40px;border:none;cursor:pointer;font-weight:600;">
+                    Quero fazer o Ritual Solar
+                </button>
+            </div>
+        </div>
+
+        <!-- ========== VSL SECTION ========== -->
+        <div class="hide" id="vsl-section" style="position:fixed;top:0;left:0;width:100%;height:100vh;background:#000;z-index:9998;display:flex;align-items:flex-start;justify-content:center;padding-top:20px;">
+            <div style="display:flex;justify-content:center;align-items:flex-start;height:100vh;width:100%;">
+                <vturb-smartplayer id="vid-691b1f7b381d9df3ecddd87f" style="display:block;margin:0 auto;width:100%;max-width:400px;"></vturb-smartplayer>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./app.js"></script>
+    <script>
+        // Initialize sign grid
+        (function() {
+            const signs = [
+                { id: 'aries', name: 'Áries', dates: '21/03 - 19/04', img: './img/aries.png' },
+                { id: 'touro', name: 'Touro', dates: '20/04 - 20/05', img: './img/touro.png' },
+                { id: 'gemeos', name: 'Gêmeos', dates: '21/05 - 20/06', img: './img/gemeos.png' },
+                { id: 'cancer', name: 'Câncer', dates: '21/06 - 22/07', img: './img/cancer.png' },
+                { id: 'leao', name: 'Leão', dates: '23/07 - 22/08', img: './img/leao.png' },
+                { id: 'virgem', name: 'Virgem', dates: '23/08 - 22/09', img: './img/virgem.png' },
+                { id: 'libra', name: 'Libra', dates: '23/09 - 22/10', img: './img/libra.png' },
+                { id: 'escorpiao', name: 'Escorpião', dates: '23/10 - 21/11', img: './img/escorpiao.png' },
+                { id: 'sagitario', name: 'Sagitário', dates: '22/11 - 21/12', img: './img/sagitario.png' },
+                { id: 'capricornio', name: 'Capricórnio', dates: '22/12 - 19/01', img: './img/capricornio.png' },
+                { id: 'aquario', name: 'Aquário', dates: '20/01 - 18/02', img: './img/aquario.png' },
+                { id: 'peixes', name: 'Peixes', dates: '19/02 - 20/03', img: './img/peixes.png' }
+            ];
+
+            const grid = document.getElementById('sign-grid');
+            signs.forEach(sign => {
+                const btn = document.createElement('button');
+                btn.className = 'bs5829';
+                btn.onclick = () => quizApp.selectSign(sign);
+                btn.innerHTML = `<img src="${sign.img}" alt="${sign.name}"><p>${sign.name}<span>${sign.dates}</span></p>`;
+                grid.appendChild(btn);
+            });
+
+            // Decades
+            const decades = [1950, 1960, 1970, 1980, 1990, 2000, 2010];
+            const decadeGrid = document.getElementById('decade-grid');
+            decades.forEach(d => {
+                const item = document.createElement('div');
+                item.className = 'decade-grid-item';
+                item.innerHTML = `<button class="decade-button" onclick="quizApp.selectDecade(${d})">${d}</button>`;
+                decadeGrid.appendChild(item);
+            });
+
+            // Civil Status
+            const statuses = [
+                { id: 'solteiro', name: 'Solteiro(a)', icon: '💔' },
+                { id: 'namorando', name: 'Namorando', icon: '💕' },
+                { id: 'casado', name: 'Casado(a)', icon: '💍' },
+                { id: 'separado', name: 'Separado(a)', icon: '💫' },
+                { id: 'viuvo', name: 'Viúvo(a)', icon: '🕊️' },
+                { id: 'noivo', name: 'Noivo(a)', icon: '💝' }
+            ];
+            const civilGrid = document.getElementById('civil-status-grid');
+            statuses.forEach(s => {
+                const btn = document.createElement('button');
+                btn.className = 'botao-civil';
+                btn.onclick = () => quizApp.selectCivilStatus(s.id);
+                btn.innerHTML = `<div style="font-size:2rem;margin-bottom:5px;">${s.icon}</div><span>${s.name}</span>`;
+                civilGrid.appendChild(btn);
+            });
+
+            // Desafios
+            const desafios = [
+                { id: 'amor', name: 'Vida Amorosa', icon: '❤️' },
+                { id: 'financas', name: 'Finanças', icon: '💰' },
+                { id: 'saude', name: 'Saúde', icon: '🏥' },
+                { id: 'felicidade', name: 'Felicidade', icon: '😊' }
+            ];
+            const desafioGrid = document.getElementById('desafio-grid');
+            desafios.forEach(d => {
+                const btn = document.createElement('button');
+                btn.className = 'botao-desafio';
+                btn.onclick = () => quizApp.selectDesafio(d.id);
+                btn.innerHTML = `<div style="font-size:2.5rem;margin-bottom:8px;">${d.icon}</div><span>${d.name}</span>`;
+                desafioGrid.appendChild(btn);
+            });
+        })();
+    </script>
+</body>
+</html>

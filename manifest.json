@@ -1,0 +1,150 @@
+{
+    "name": "Teste Astrológico - Clone",
+    "version": "1.0.0",
+    "description": "Clone funcional do funil astrológico testeastrologico.misteriosdaalma.com",
+    "original_url": "https://testeastrologico.misteriosdaalma.com",
+    "funnel_map": {
+        "steps": [
+            {
+                "step": 1,
+                "name": "sign_selection",
+                "title": "Seleção do Signo Solar",
+                "file": "index.html",
+                "description": "Grid com 12 signos do zodíaco para seleção"
+            },
+            {
+                "step": 2,
+                "name": "day_selection",
+                "title": "Dia de Nascimento",
+                "file": "step2.html",
+                "description": "Seleção do dia dentro do range do signo escolhido"
+            },
+            {
+                "step": 3,
+                "name": "decade_selection",
+                "title": "Década de Nascimento",
+                "file": "step3.html",
+                "description": "Seleção da década (1950-2010)"
+            },
+            {
+                "step": 4,
+                "name": "year_selection",
+                "title": "Ano de Nascimento",
+                "file": "step4.html",
+                "description": "Seleção do ano exato dentro da década"
+            },
+            {
+                "step": 5,
+                "name": "civil_status",
+                "title": "Estado Civil",
+                "file": "step5.html",
+                "description": "Solteiro, Namorando, Casado, Separado, Viúvo, Noivo"
+            },
+            {
+                "step": 6,
+                "name": "challenge",
+                "title": "Maior Desafio Atual",
+                "file": "step6.html",
+                "description": "Vida Amorosa, Finanças, Saúde, Felicidade"
+            },
+            {
+                "step": 7,
+                "name": "gender",
+                "title": "Gênero",
+                "file": "step7.html",
+                "description": "Feminino ou Masculino"
+            },
+            {
+                "step": 8,
+                "name": "name_input",
+                "title": "Primeiro Nome",
+                "file": "step8.html",
+                "description": "Input do primeiro nome do usuário"
+            }
+        ],
+        "post_quiz": [
+            {
+                "name": "loading",
+                "title": "Tela de Carregamento",
+                "description": "Progress bar animada por 5 segundos"
+            },
+            {
+                "name": "warning_modal",
+                "title": "Modal de Aviso (Som)",
+                "description": "Pede para ativar o som antes de iniciar a leitura"
+            },
+            {
+                "name": "audio_phase_1",
+                "title": "Leitura Personalizada (Parte 1)",
+                "description": "Áudio personalizado com slideshow de imagens baseado em gênero, idade e estado civil"
+            },
+            {
+                "name": "audio_phase_2",
+                "title": "Leitura do Desafio (Parte 2)",
+                "description": "Áudio sobre o desafio escolhido com slideshow temático"
+            },
+            {
+                "name": "cta",
+                "title": "Call to Action",
+                "description": "Botão 'Quero fazer o Ritual Solar'"
+            },
+            {
+                "name": "vsl",
+                "title": "Video Sales Letter",
+                "description": "Player ConverteAI/VTurb com pitch de vendas"
+            }
+        ]
+    },
+    "audio_system": {
+        "phase_1": {
+            "path_pattern": "audio/p1/{gender}_{age}_{civil}.mp3",
+            "variables": {
+                "gender": ["h", "m"],
+                "age": ["20", "30", "40", "50", "60"],
+                "civil": ["c", "s"]
+            },
+            "total_files": 20,
+            "description": "Áudio personalizado baseado em gênero (h=homem, m=mulher), faixa etária e estado civil (c=casado/namorando/noivo, s=solteiro/separado/viúvo)"
+        },
+        "phase_2": {
+            "files": [
+                "audio/p2/felicidade.mp3",
+                "audio/p2/saude.mp3",
+                "audio/p2/dinheiro.mp3",
+                "audio/p2/h_casado.mp3",
+                "audio/p2/m_casada.mp3",
+                "audio/p2/h_solteiro.mp3",
+                "audio/p2/m_solteira.mp3"
+            ],
+            "total_files": 7,
+            "description": "Áudio baseado no desafio escolhido. Para 'amor', varia por gênero e estado civil"
+        }
+    },
+    "animation_system": {
+        "phase_1": {
+            "path_pattern": "animations/p1/{gender}_{age}_{civil}.json",
+            "description": "Timeline JSON com frames de imagem e texto sincronizados com o áudio"
+        },
+        "phase_2": {
+            "path_pattern": "animations/p2/{audio_name}.json",
+            "description": "Timeline JSON para a segunda fase do áudio"
+        }
+    },
+    "vsl": {
+        "platform": "ConverteAI (VTurb)",
+        "account_id": "0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5",
+        "player_id": "691b1f7b381d9df3ecddd87f",
+        "player_script": "https://scripts.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/players/691b1f7b381d9df3ecddd87f/v4/player.js",
+        "m3u8_url": "https://cdn.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/691b1f1ca1e8509e85b2391a/main.m3u8"
+    },
+    "assets": {
+        "images": {
+            "signs": "img/{sign_name}.png",
+            "background": "img/dark-bg-wide.jpg",
+            "gender_icons": ["img/female.png", "img/masculine.png"],
+            "slideshow_p1": "imgs/*.png",
+            "slideshow_p2": "assets/imgs/*.png"
+        },
+        "fonts": ["Sora (Google Fonts)"]
+    }
+}

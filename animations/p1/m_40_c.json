@@ -1,0 +1,534 @@
+[
+    {
+        "frameName": "varNomeSigno",
+        "type": "title",
+        "content": "<br/>Leitura<br/>Personalizada<br/>Para:<br/>[nome]<br/><br/>Nascimento: [data-nascimento]<br/><br/>Signo Solar: [signo]",
+        "dataLayer": {
+            "event": "p1-play"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "top_center",
+                "position_to": "top_center",
+                "duration": 1,
+                "time": 0,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 9,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase13",
+        "type": "image",
+        "content": "../imgs/apresentacao_mahila.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 10,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 14,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase13",
+        "type": "image",
+        "content": "../imgs/1.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 15,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 20,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },    
+    {
+        "frameName": "frase",
+        "type": "image",
+        "content": "../imgs/2.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 21,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 26,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase18",
+        "type": "image",
+        "content": "../imgs/3.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 27,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 36,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase19",
+        "type": "image",
+        "content": "../imgs/4.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 37,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 46,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase19",
+        "type": "image",
+        "content": "../imgs/6.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 47,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 49,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase19",
+        "type": "image",
+        "content": "../imgs/7.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 50,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 60,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase19",
+        "type": "image",
+        "content": "../imgs/8.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 61,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 72,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase19",
+        "type": "image",
+        "content": "../imgs/9.png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 73,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 83,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "frase19",
+        "type": "image",
+        "content": "../imgs/[signo-foto].png",
+        "style": {
+            "width": "350px",
+            "max-width": "80vw"
+        },
+        "moving": true,
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 84,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 215,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+{
+    "frameName": "frase19",
+    "type": "image",
+    "content": "../imgs/23.png",
+    "style": {
+        "width": "350px",
+        "max-width": "80vw"
+    },
+    "moving": true,
+    "efects": [
+        {
+            "type_animation": "fromTo",
+            "position_from": "center",
+            "position_to": "",
+            "duration": 1,
+            "time": 216,
+            "from_animation": {
+                "opacity": 0,
+                "scale": 1
+            },
+            "to_animation": {
+                "opacity": 1,
+                "scale": 1,
+                "delay": ""
+            }
+        },
+        {
+            "type_animation": "to",
+            "duration": 1,
+            "time": 228,
+            "to_animation": {
+                "opacity": 0,
+                "scale": 1
+            }
+        }
+    ]
+},
+{
+    "frameName": "frase19",
+    "type": "image",
+    "content": "../imgs/24.png",
+    "style": {
+        "width": "350px",
+        "max-width": "80vw"
+    },
+    "moving": true,
+    "efects": [
+        {
+            "type_animation": "fromTo",
+            "position_from": "center",
+            "position_to": "",
+            "duration": 1,
+            "time": 229,
+            "from_animation": {
+                "opacity": 0,
+                "scale": 1
+            },
+            "to_animation": {
+                "opacity": 1,
+                "scale": 1,
+                "delay": ""
+            }
+        },
+        {
+            "type_animation": "to",
+            "duration": 1,
+            "time": 237,
+            "to_animation": {
+                "opacity": 0,
+                "scale": 1
+            }
+        }
+    ]
+},
+{
+    "frameName": "frase19",
+    "type": "image",
+    "content": "../imgs/25.png",
+    "style": {
+        "width": "350px",
+        "max-width": "80vw"
+    },
+    "moving": true,
+    "efects": [
+        {
+            "type_animation": "fromTo",
+            "position_from": "center",
+            "position_to": "",
+            "duration": 1,
+            "time": 238,
+            "from_animation": {
+                "opacity": 0,
+                "scale": 1
+            },
+            "to_animation": {
+                "opacity": 1,
+                "scale": 1,
+                "delay": ""
+            }
+        },
+        {
+            "type_animation": "to",
+            "duration": 1,
+            "time": 247,
+            "to_animation": {
+                "opacity": 0,
+                "scale": 1
+            }
+        }
+    ]
+},
+{
+    "frameName": "frase19",
+    "type": "image",
+    "content": "../imgs/26.png",
+    "style": {
+        "width": "350px",
+        "max-width": "80vw"
+    },
+    "moving": true,
+    "efects": [
+        {
+            "type_animation": "fromTo",
+            "position_from": "center",
+            "position_to": "",
+            "duration": 1,
+            "time": 248,
+            "

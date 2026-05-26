@@ -1,0 +1,696 @@
+[
+    {
+        "frameName": "titleOla",
+        "type": "title",
+        "content": "Obrigada por continuar comigo!",
+        "style": {
+            "font-size": "2.5rem",
+            "max-width": "80vw"
+        },
+        "dataLayer": {
+            "event": "num-p2-play"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 0,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 4,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgDividaKarmica",
+        "type": "image",
+        "content": "../assets/imgs/img_analiseastrologica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 5,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 9,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "name": "imgCaminhoDividaKarica",
+        "type": "image",
+        "content": "../assets/imgs/img_potencial_astrologico.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "center",
+                "duration": 1,
+                "time": 10,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 19,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_potencial_casado.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 20,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 26,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_casada_esfriando.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 27,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 44,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_casal_separado.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 45,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 60,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mesa_separada.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 61,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 73,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_casal_distante.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 74,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 89,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_tesouro_amor.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 90,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 104,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_linha_amor.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 105,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 123,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_astrologia_chave.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 124,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 137,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 138,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 144,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila_casada.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 145,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 167,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_povos_antigos.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 168,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 187,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_famosos.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 188,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 199,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_transito_casado.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 200,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 218,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_reconexao_casado.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 219,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 232,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento1_casada.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 235,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 270,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento2_casada.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 271,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 301,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+
+    {
+        "frameName": "form3",
+        "type": "form",
+        "content": "[form3]",
+        "time": 313
+    }
+]
